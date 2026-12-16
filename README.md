@@ -122,8 +122,11 @@ Chunk size, overlap, number of retrieved chunks, and temperature can be changed 
 ├── requirements.txt     # Runtime dependencies
 ├── requirements-dev.txt # + test dependencies
 ├── pyproject.toml       # pytest & ruff configuration
-└── .env.example         # Configuration template
+├── .env.example         # Configuration template
+└── .claude/skills/citechat-dev/SKILL.md   # Guide for AI coding agents (Claude Code)
 ```
+
+> 🤖 **Working with an AI coding agent?** [`SKILL.md`](.claude/skills/citechat-dev/SKILL.md) explains the architecture, commands, and rules of this project, and Claude Code loads it automatically.
 
 ## 🧪 Tests
 
