@@ -1,0 +1,16 @@
+[project]
+name = "citechat"
+version = "1.0.0"
+description = "Chat with your PDFs using RAG, with OpenAI or local Ollama models."
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
