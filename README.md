@@ -33,8 +33,8 @@ Works with **OpenAI**, or **fully locally and free with [Ollama](https://ollama.
 **1. Install** (Python 3.10+)
 
 ```bash
-git clone https://github.com/astute38boy/citechat.git
-cd citechat
+git clone https://github.com/astute38boy/CiteChat.git
+cd CiteChat
 
 python -m venv .venv
 .venv\Scripts\activate          # Windows
